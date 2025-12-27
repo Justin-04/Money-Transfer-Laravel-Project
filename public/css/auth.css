@@ -1,0 +1,232 @@
+/* ============ MONEY-ME AUTH STYLE ============ */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap');
+
+body {
+    background: linear-gradient(135deg, #000000, #1a1a1a);
+    font-family: 'Poppins', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    color: #fff;
+}
+
+.auth-container {
+    background: #111;
+    padding: 2.8rem 3rem;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(255, 215, 0, 0.15);
+    width: 380px;
+    text-align: center;
+    border: 1px solid rgba(255, 215, 0, 0.15);
+    animation: fadeIn 0.6s ease;
+}
+
+/* Title */
+.brand-title {
+    font-size: 1.8rem;
+    font-weight: 700;
+    background: linear-gradient(90deg, #ffd700, #ffcc33);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin-bottom: 1.5rem;
+}
+
+h2 {
+    margin-bottom: 0.3rem;
+    font-size: 1.4rem;
+    color: #fff;
+}
+
+p {
+    color: #bbb;
+    margin-bottom: 1.5rem;
+    font-size: 0.95rem;
+}
+
+/* Inputs */
+.form-group {
+    text-align: left;
+    margin-bottom: 1.2rem;
+}
+
+label {
+    display: block;
+    margin-bottom: 0.35rem;
+    font-weight: 600;
+    font-size: 0.9rem;
+    color: #ffea80;
+}
+
+input {
+    width: 100%;
+    padding: 0.7rem 0.9rem;
+    border: 1px solid #333;
+    background: #1b1b1b;
+    border-radius: 10px;
+    color: #fff;
+    font-size: 0.95rem;
+    transition: all 0.25s ease;
+}
+
+input:focus {
+    border-color: #ffcc00;
+    box-shadow: 0 0 6px rgba(255, 215, 0, 0.5);
+    outline: none;
+}
+
+/* Buttons */
+.btn-primary {
+    width: 100%;
+    background: linear-gradient(90deg, #ffcc00, #ffb300);
+    color: #000;
+    border: none;
+    padding: 0.85rem;
+    font-size: 1rem;
+    font-weight: 600;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+    background: linear-gradient(90deg, #ffdb4d, #ffb300);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 10px rgba(255, 215, 0, 0.3);
+}
+
+.btn-google {
+    width: 100%;
+    background: #fff;
+    border: 1px solid #ddd;
+    padding: 0.75rem;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    cursor: pointer;
+    font-weight: 600;
+    color: #333;
+    transition: all 0.3s ease;
+    margin: 5px;
+}
+
+.btn-google img {
+    width: 18px;
+    height: 18px;
+}
+
+.btn-google:hover {
+    background: #fafafa;
+    transform: translateY(-2px);
+}
+
+/* Divider */
+.divider {
+    margin: 1.2rem 0;
+    color: #aaa;
+    position: relative;
+    text-transform: uppercase;
+    font-size: 0.8rem;
+}
+
+.divider::before, .divider::after {
+    content: "";
+    position: absolute;
+    width: 40%;
+    height: 1px;
+    background: #333;
+    top: 50%;
+}
+
+.divider::before { left: 0; }
+.divider::after { right: 0; }
+
+/* Errors */
+.error {
+    color: #ff4d4d;
+    font-size: 0.85rem;
+    margin-top: 0.25rem;
+}
+
+/* Animation */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+    .auth-container {
+        width: 90%;
+        padding: 2rem;
+    }
+}
+
+/* ====== Money-Me Role Dropdown Styling ====== */
+select {
+    width: 100%;
+    padding: 0.75rem 0.9rem;
+    border: 1px solid #333;
+    background: #1b1b1b;
+    color: #fff;
+    border-radius: 10px;
+    font-size: 0.95rem;
+    transition: all 0.25s ease;
+    appearance: none;              /* remove native arrow */
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    background-image: linear-gradient(100deg, #ffcc00, #ffb300); /* gold accent arrow */
+    background-repeat: no-repeat;
+    background-size: 12px 12px;
+    background-position: right 1rem center;
+    background-origin: content-box;
+}
+
+/* When user focuses on the dropdown */
+select:focus {
+    border-color: #ffcc00;
+    box-shadow: 0 0 6px rgba(255, 215, 0, 0.5);
+    outline: none;
+}
+
+/* Optional hover effect for a polished look */
+select:hover {
+    border-color: #ffdb4d;
+    box-shadow: 0 0 8px rgba(255, 215, 0, 0.3);
+}
+
+/* Style the dropdown options themselves */
+select option {
+    background: #111;
+    color: #fff;
+    font-weight: 500;
+    padding: 0.5rem;
+}
+
+/*!* ====== LinkedIn Button Styling ====== *!*/
+/*.btn-linkedin {*/
+/*    width: 100%;*/
+/*    !*background: #0077b5;*!*/
+/*    border: none;*/
+/*    padding: 0.75rem;*/
+/*    border-radius: 10px;*/
+/*    color: #000;*/
+/*    font-weight: 600;*/
+/*    display: flex;*/
+/*    align-items: center;*/
+/*    justify-content: center;*/
+/*    gap: 10px;*/
+/*    cursor: pointer;*/
+/*    transition: all 0.3s ease;*/
+/*}*/
+/*.btn-linkedin:hover {*/
+/*    background: #ffffff;*/
+/*}*/
+/*.btn-linkedin img {*/
+/*    width: 18px;*/
+/*    height: 18px;*/
+/*}*/

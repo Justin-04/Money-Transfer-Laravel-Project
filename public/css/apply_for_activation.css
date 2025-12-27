@@ -1,0 +1,94 @@
+/* Additional styling specific to this page */
+.upload-section {
+    background: #1b1b1b;
+    border: 2px dashed #ffcc00;
+    border-radius: 15px;
+    padding: 2rem;
+    text-align: center;
+    margin-bottom: 1.5rem;
+    position: relative;
+    transition: all 0.3s ease;
+}
+
+.upload-section:hover {
+    border-color: #ffdb4d;
+    box-shadow: 0 0 10px rgba(255, 215, 0, 0.2);
+}
+
+.upload-section input[type="file"] {
+    display: none;
+}
+
+.upload-icon {
+    font-size: 3rem;
+    color: #ffcc00;
+    margin-bottom: 0.5rem;
+}
+
+.btn-upload {
+    margin-top: 1rem;
+    background: linear-gradient(90deg, #ffcc00, #ffb300);
+    color: #000;
+    border: none;
+    padding: 0.7rem 1.5rem;
+    border-radius: 10px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.btn-upload:hover {
+    background: linear-gradient(90deg, #ffdb4d, #ffb300);
+    transform: translateY(-2px);
+}
+
+.or-divider {
+    margin: 1.5rem 0;
+    text-align: center;
+    color: #aaa;
+    font-size: 0.9rem;
+    position: relative;
+}
+
+.or-divider::before, .or-divider::after {
+    content: "";
+    position: absolute;
+    height: 1px;
+    width: 35%;
+    background: #333;
+    top: 50%;
+}
+
+.or-divider::before { left: 0; }
+.or-divider::after { right: 0; }
+
+form .form-group {
+    text-align: left;
+    margin-bottom: 1rem;
+}
+
+label {
+    color: #ffea80;
+    font-size: 0.9rem;
+}
+
+input, select {
+    width: 100%;
+    padding: 0.7rem 0.9rem;
+    background: #1b1b1b;
+    border: 1px solid #333;
+    border-radius: 10px;
+    color: #fff;
+    font-size: 0.95rem;
+    transition: all 0.25s ease;
+}
+
+input:focus, select:focus {
+    border-color: #ffcc00;
+    box-shadow: 0 0 6px rgba(255, 215, 0, 0.5);
+    outline: none;
+}
+
+.btn-primary {
+    margin-top: 1rem;
+}
